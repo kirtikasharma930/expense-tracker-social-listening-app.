@@ -1,0 +1,8 @@
+# Processed Data Directory
+
+This directory contains cleaned, transformed, and feature-engineered datasets ready for model training, statistical analytics, and reporting.
+
+### Rules:
+- Generated during pipeline execution (via `src/data_cleaning.py` and `src/feature_engineering.py`).
+- Excluded from git tracking via `.gitignore`.
+

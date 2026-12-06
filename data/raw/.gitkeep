@@ -1,0 +1,9 @@
+# Raw Data Directory
+
+This directory stores original, unmodified transaction datasets (e.g. exported CSV files from financial institutions, raw receipts, or raw synthetic generator dumps).
+
+### Rules:
+1. **Never commit real personal or sensitive financial records** (bank statements, account numbers, credit card statements) to this repository.
+2. The `.gitignore` is configured to exclude all data files (`*.csv`, `*.xlsx`, `*.json`, `*.parquet`) from version control.
+3. Only non-sensitive, synthetic sample files may be processed here for testing purposes.
+

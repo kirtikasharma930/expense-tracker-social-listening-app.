@@ -1,0 +1,10 @@
+# Core Data Science & Analytics
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Interactive Web Dashboard
+streamlit>=1.30.0
+
+# Testing & Quality Assurance
+pytest>=8.0.0
+
